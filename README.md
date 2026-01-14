@@ -17,6 +17,6 @@ This repository is the official implementation of **RecLoRA**. Our work addresse
 
 * [ ] Core Model Architecture (Recursive LoRA + Gating Policy)
 * [ ] Training and Evaluation Pipelines
-* [ ] Pre-trained weights (subject to institutional policy)
+* [ ] Pre-trained weights
 
 ---
